@@ -1,7 +1,7 @@
 # Tiến độ chuyển website khỏi Wix
 
 ## Đã xong (9/12/2026)
-- Web mới chạy trên GitHub Pages với tên miền vlondonnailsdesign.co.uk (A records → 185.199.108–111.153, CNAME www → vlondonnailsdesign.github.io).
+- Web mới chạy trên GitHub Pages, tên miền chính www.vlondonnailsdesign.co.uk (bản không www tự chuyển sang www, giống Wix cũ, để tránh lỗi chuyển hướng vòng lặp do trình duyệt nhớ lệnh chuyển của Wix) (A records → 185.199.108–111.153, CNAME www → vlondonnailsdesign.github.io).
 - Đã bật Enforce HTTPS. Đã xóa CNAME `app` (Adalo cũ).
 - Đã tắt gia hạn gói Wix Premium Core (hết hạn 1/1/2027).
 - Bản ghi email Google (MX, TXT spf, google-site-verification) trên Wix: giữ nguyên, không đổi.
