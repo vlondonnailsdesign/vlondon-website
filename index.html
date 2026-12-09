@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VLondon Nails Design | Nail Salon in Harlow</title>
+<meta name="description" content="VLondon Nails Design, 2 East Walk, Harlow CM20 1JH. Acrylic, BIAB, gel manicures and pedicures. Call 01279 411 299.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#fbf6f1; --blush:#f6e6e1; --ink:#2b2220; --muted:#7a6a64;
+    --gold:#a8792a; --gold-soft:#d9b36a; --line:#eadcd4; --orange:#e8782f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Jost",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;font-size:16px;padding-bottom:72px}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(2rem,6vw,2.8rem);line-height:1.1;text-align:center}
+  .eyebrow{display:block;text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:.75rem;color:var(--gold);margin-bottom:8px}
+  section{padding:64px 0}
+
+  /* header */
+  header{position:sticky;top:0;z-index:10;background:rgba(251,246,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  header img{height:44px;width:auto}
+  nav a{text-decoration:none;font-size:.9rem;margin-left:22px;color:var(--muted)}
+  nav a:hover{color:var(--ink)}
+  @media(max-width:640px){nav{display:none}}
+
+  /* hero */
+  .hero{text-align:center;padding:56px 0 64px;background:radial-gradient(120% 80% at 50% 0%,var(--blush),var(--cream) 70%)}
+  .hero img.logo{width:min(440px,86%);margin:0 auto 24px}
+  .hero p.lead{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(1.3rem,4.5vw,1.7rem);color:var(--muted);max-width:30ch;margin:0 auto 28px}
+  .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;text-decoration:none;font-weight:500;font-size:.95rem;border:1px solid var(--ink)}
+  .btn.solid{background:var(--ink);color:#fff}
+  .btn.ghost{background:transparent}
+  .hero .open{margin-top:22px;font-size:.88rem;color:var(--muted)}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle;background:#bbb}
+  .dot.on{background:#3a9d5d}
+
+  /* gallery */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:32px}
+  @media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr);gap:12px}}
+  .grid .ph{aspect-ratio:4/5;border-radius:6px;background:linear-gradient(135deg,#f3dcd5,#ead2c3);display:flex;align-items:center;justify-content:center;color:#b79a8c;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+  .grid .g{border:0;padding:0;background:#eee;border-radius:6px;overflow:hidden;cursor:zoom-in;aspect-ratio:1}
+  .grid .g img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .grid .g:hover img{transform:scale(1.04)}
+  .grid .g.more{display:none}
+  .grid.all .g.more{display:block}
+  button.btn{font:inherit;cursor:pointer;color:var(--ink)}
+  .lb{position:fixed;inset:0;background:rgba(20,15,14,.94);display:none;align-items:center;justify-content:center;z-index:50}
+  .lb.on{display:flex}
+  .lb img{max-width:94vw;max-height:84vh;border-radius:6px}
+  .lb button{position:absolute;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer;padding:12px 18px;line-height:1}
+  .lb .x{top:8px;right:8px}.lb .pv{left:4px;top:50%;transform:translateY(-50%)}.lb .nx{right:4px;top:50%;transform:translateY(-50%)}
+  .center{text-align:center;margin-top:28px}
+  .link{color:var(--gold);font-weight:500;text-decoration:none;border-bottom:1px solid var(--gold-soft)}
+
+  /* prices */
+  #prices{background:#fff}
+  .note{text-align:center;color:var(--muted);font-size:.92rem;margin-top:10px}
+  .menu{margin-top:36px;display:grid;gap:40px}
+  @media(min-width:860px){.menu{grid-template-columns:1fr 1fr;gap:48px 56px}.menu .wide{grid-column:1/-1}}
+  .menu h3{font-family:"Cormorant Garamond",serif;font-size:1.6rem;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:6px}
+  .menu .sub{font-size:.85rem;color:var(--muted);margin-bottom:10px}
+  table{width:100%;border-collapse:collapse;font-size:.95rem}
+  th{font-weight:500;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:right;padding:8px 0 6px 10px;vertical-align:bottom}
+  th:first-child{text-align:left;padding-left:0}
+  td{padding:10px 0 10px 10px;border-bottom:1px dashed var(--line);text-align:right;white-space:nowrap}
+  td:first-child{text-align:left;padding-left:0;white-space:normal}
+  td small{display:block;color:var(--muted);font-size:.78rem}
+  .from{font-size:.75rem;color:var(--muted);font-style:italic;margin-right:3px}
+  .extras{margin-top:36px;padding:20px 22px;background:var(--cream);border-radius:8px;font-size:.92rem;color:var(--muted)}
+  .extras li{margin:4px 0 4px 18px}
+
+  /* visit */
+  .visit{display:grid;gap:28px;margin-top:36px}
+  @media(min-width:860px){.visit{grid-template-columns:1fr 1.2fr;align-items:stretch}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px}
+  .card h3{font-family:"Cormorant Garamond",serif;font-size:1.4rem;font-weight:600;margin-bottom:10px}
+  .hours div{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed var(--line)}
+  .hours div.today{font-weight:500;color:var(--gold)}
+  .hours div span:last-child{white-space:nowrap;padding-left:12px}
+  .hours small{display:block;font-size:.78rem;color:var(--muted);font-weight:400}
+  .contact p{margin:6px 0}
+  .contact a{text-decoration:none;border-bottom:1px solid var(--line)}
+  .map{border-radius:10px;overflow:hidden;border:1px solid var(--line);min-height:320px}
+  .map iframe{width:100%;height:100%;min-height:320px;border:0}
+
+  footer{text-align:center;padding:36px 20px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+  footer .social{margin-bottom:10px}
+  footer .social a{margin:0 10px;text-decoration:none;color:var(--ink)}
+
+  /* mobile action bar */
+  .bar{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;background:var(--ink);z-index:20}
+  .bar a{color:#fff;text-decoration:none;text-align:center;padding:16px 0 calc(16px + env(safe-area-inset-bottom));font-weight:500;font-size:.95rem}
+  .bar a+a{border-left:1px solid rgba(255,255,255,.2)}
+  @media(min-width:860px){.bar{display:none}body{padding-bottom:0}}
+
+  /* ===== Christmas theme (active when <html> has class "xmas") ===== */
+  .xmas-only{display:none}
+  html.xmas .xmas-only{display:block}
+  html.xmas .default-only{display:none}
+  html.xmas{--xred:#9e1f2c;--xgreen:#1f4433}
+  .xmas-banner{background:var(--xred);color:#fff;text-align:center;font-size:.88rem;padding:9px 16px;letter-spacing:.02em}
+  .xmas-banner a{color:#fff;font-weight:500}
+  html.xmas .hero{background:radial-gradient(120% 80% at 50% 0%,#f3dcd8,var(--cream) 72%)}
+  html.xmas .btn.solid{background:var(--xgreen);border-color:var(--xgreen)}
+  html.xmas .btn.ghost{border-color:var(--xgreen);color:var(--xgreen)}
+  html.xmas .eyebrow{color:var(--xred)}
+  html.xmas .bar{background:var(--xgreen)}
+  html.xmas .hours div.today{color:var(--xred)}
+  .holly{width:min(300px,70%);margin:0 auto 18px;display:none}
+  html.xmas .holly{display:block}
+  #snow{position:fixed;inset:0;pointer-events:none;z-index:30;display:none}
+  html.xmas #snow{display:block}
+  @media (prefers-reduced-motion:reduce){#snow{display:none!important}}
+</style>
+<script>
+  // ===== CHRISTMAS THEME SWITCH =====
+  // "auto" = on automatically from 1 December to 6 January (UK time)
+  // "on"   = always on
+  // "off"  = always off
+  var CHRISTMAS = "auto";
+  (function(){
+    var q=(location.search.match(/[?&]christmas=(on|off)/)||[])[1];
+    var mode=q||CHRISTMAS, on=mode==="on";
+    if(mode==="auto"){
+      var d=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",month:"numeric",day:"numeric"}).formatToParts(new Date());
+      var m=+d.find(function(x){return x.type==="month"}).value, day=+d.find(function(x){return x.type==="day"}).value;
+      on=(m===12)||(m===1&&day<=6);
+    }
+    if(on) document.documentElement.classList.add("xmas");
+  })();
+</script>
+</head>
+<body>
+<div class="xmas-only xmas-banner">Merry Christmas from all of us at VLondon Nails Design. <span id="xhLink">See our <a href="#xmasHours">Christmas opening hours</a> or </span><a href="tel:+441279411299">call 01279 411 299</a> to book your festive nails.</div>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<header>
+  <div class="wrap">
+    <a href="#top"><img src="images/logo.webp" alt="VLondon Nails Design"></a>
+    <nav><a href="#gallery">Gallery</a><a href="#prices">Prices</a><a href="#visit">Visit us</a></nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <img class="logo" src="images/logo.webp" alt="VLondon Nails Design">
+      <svg class="holly" viewBox="0 0 300 40" aria-hidden="true">
+        <g fill="none" stroke="#c9a24a" stroke-width="1"><path d="M10 20 H118"/><path d="M182 20 H290"/></g>
+        <g transform="translate(150 20)">
+          <path d="M-4 0 C-14 -14 -30 -12 -36 -2 C-30 -4 -26 2 -30 6 C-22 2 -16 6 -14 10 C-12 4 -6 4 -4 0Z" fill="#1f4433"/>
+          <path d="M4 0 C14 -14 30 -12 36 -2 C30 -4 26 2 30 6 C22 2 16 6 14 10 C12 4 6 4 4 0Z" fill="#2c5a44"/>
+          <circle cx="-5" cy="3" r="5" fill="#9e1f2c"/><circle cx="5" cy="4" r="5" fill="#b8323f"/><circle cx="0" cy="-4" r="5" fill="#9e1f2c"/>
+        </g>
+      </svg>
+      <p class="lead default-only">Acrylics, BIAB and gel nails in the heart of Harlow.</p>
+      <p class="lead xmas-only">Festive nails for the party season, in the heart of Harlow.</p>
+      <div class="btns">
+        <a class="btn solid" href="tel:+441279411299">Call 01279 411 299</a>
+        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=VLondon+Nails+Design+2+East+Walk+Harlow+CM20+1JH" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <p class="open" id="openNow"></p>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <span class="eyebrow">Our work</span>
+      <h2>Recent sets</h2>
+      <div class="grid" id="grid">
+        <button class="g" data-i="0"><img src="images/nails-01.webp" alt="Black and white swirl stiletto nails" loading="lazy" width="800" height="800"></button>
+        <button class="g" data-i="1"><img src="images/nails-02.webp" alt="Almond French nails with hand-painted flowers" loading="lazy" width="800" height="800"></button>
+        <button class="g" data-i="2"><img src="images/nails-03.webp" alt="Pink glitter nails with white diagonal French tips" loading="lazy" width="800" height="800"></button>
+        <button class="g" data-i="3"><img src="images/nails-04.webp" alt="Sage green matte nails with hand-painted daisies" loading="lazy" width="800" height="800"></button>
+        <button class="g" data-i="4"><img src="images/nails-05.webp" alt="Almond French nails with pink hearts" loading="lazy" width="800" height="800"></button>
+        <button class="g" data-i="5"><img src="images/nails-06.webp" alt="Sunset ombre coffin nails" loading="lazy" width="800" height="800"></button>
+        <button class="g" data-i="6"><img src="images/nails-07.webp" alt="Pink and orange French nails with 3D flowers" loading="lazy" width="800" height="800"></button>
+        <button class="g" data-i="7"><img src="images/nails-08.webp" alt="Nude nails with pink and white line art" loading="lazy" width="800" height="800"></button>
+        <button class="g" data-i="8"><img src="images/nails-09.webp" alt="French nails with green and pink hibiscus art" loading="lazy" width="800" height="800"></button>
+        <button class="g" data-i="9"><img src="images/nails-10.webp" alt="Milky ombre nails with 3D flowers and gold 21" loading="lazy" width="800" height="800"></button>
+        <button class="g" data-i="10"><img src="images/nails-11.webp" alt="Stiletto French nails with crystal bows and pearls" loading="lazy" width="800" height="800"></button>
+        <button class="g" data-i="11"><img src="images/nails-12.webp" alt="Blue butterfly and glitter acrylic nails" loading="lazy" width="800" height="800"></button>
+        <button class="g more" data-i="12"><img src="images/nails-13.webp" alt="Nude nails with pastel stripes" loading="lazy" width="800" height="800"></button>
+        <button class="g more" data-i="13"><img src="images/nails-14.webp" alt="Orange French tips with painted oranges" loading="lazy" width="800" height="800"></button>
+        <button class="g more" data-i="14"><img src="images/nails-15.webp" alt="White ombre nails with caviar beads and crystals" loading="lazy" width="800" height="800"></button>
+        <button class="g more" data-i="15"><img src="images/nails-16.webp" alt="Nude nails with gold stars, moons and red hearts" loading="lazy" width="800" height="800"></button>
+        <button class="g more" data-i="16"><img src="images/nails-17.webp" alt="Blue and white swirl French nails" loading="lazy" width="800" height="800"></button>
+        <button class="g more" data-i="17"><img src="images/nails-18.webp" alt="Milky ombre coffin nails with pink hearts and glitter" loading="lazy" width="800" height="800"></button>
+        <button class="g more" data-i="18"><img src="images/nails-19.webp" alt="White glitter ombre nails with crystals" loading="lazy" width="800" height="800"></button>
+        <button class="g more" data-i="19"><img src="images/nails-20.webp" alt="Yellow ombre nails with clear butterfly accents" loading="lazy" width="800" height="800"></button>
+        <button class="g more" data-i="20"><img src="images/nails-21.webp" alt="Orange ombre nails with palm tree art" loading="lazy" width="800" height="800"></button>
+        <button class="g more" data-i="21"><img src="images/nails-22.webp" alt="Pink coffin nails with glitter accents" loading="lazy" width="800" height="800"></button>
+        <button class="g more" data-i="22"><img src="images/nails-23.webp" alt="Nude coffin nails with blue flame tips" loading="lazy" width="800" height="800"></button>
+        <button class="g more" data-i="23"><img src="images/nails-24.webp" alt="Hand-painted horror film nail art" loading="lazy" width="800" height="800"></button>
+        <button class="g more" data-i="24"><img src="images/nails-25.webp" alt="Black and red Halloween nails with spider webs" loading="lazy" width="800" height="800"></button>
+      </div>
+      <p class="center"><button class="btn ghost" id="showMore">Show more photos</button></p>
+      <p class="center"><a class="link" href="https://www.instagram.com/vlondon_nails/" target="_blank" rel="noopener">See more on Instagram @VLondon_Nails</a></p>
+    </div>
+  </section>
+
+  <section id="prices">
+    <div class="wrap">
+      <span class="eyebrow">Price list</span>
+      <h2>Services &amp; prices</h2>
+      <p class="note">Prices may vary depending on length and design.</p>
+
+      <div class="menu">
+        <div class="wide">
+          <h3>Acrylic</h3>
+          <table>
+            <tr><th>Service</th><th>Full set</th><th>Infill</th><th>Take off<br>&amp; redo</th></tr>
+            <tr><td>Acrylic</td><td><span class="from">from</span>£35</td><td><span class="from">from</span>£28</td><td><span class="from">from</span>£43</td></tr>
+            <tr><td>Ombre</td><td><span class="from">from</span>£38</td><td><span class="from">from</span>£35</td><td><span class="from">from</span>£46</td></tr>
+            <tr><td>French white tips</td><td><span class="from">from</span>£38</td><td><span class="from">from</span>£33</td><td><span class="from">from</span>£46</td></tr>
+            <tr><td>French colour tips</td><td><span class="from">from</span>£41</td><td><span class="from">from</span>£33</td><td><span class="from">from</span>£48</td></tr>
+          </table>
+        </div>
+
+        <div>
+          <h3>Natural nails</h3>
+          <p class="sub">White or colour tips on gel: £5 to £8 extra.</p>
+          <table>
+            <tr><th>Service</th><th>New</th><th>Redo</th></tr>
+            <tr><td>Manicure<small>with gel colour</small></td><td><span class="from">from</span>£35</td><td><span class="from">from</span>£38</td></tr>
+            <tr><td>Pedicure</td><td><span class="from">from</span>£35</td><td><span class="from">from</span>£38</td></tr>
+            <tr><td>BIAB (builder gel)<small>on natural nails</small></td><td><span class="from">from</span>£31</td><td><span class="from">from</span>£33</td></tr>
+            <tr><td>BIAB white tips</td><td><span class="from">from</span>£35</td><td><span class="from">from</span>£36</td></tr>
+            <tr><td>BIAB extension<small>redo price is for infill</small></td><td><span class="from">from</span>£40</td><td><span class="from">from</span>£33</td></tr>
+            <tr><td>Gel colour on hands</td><td><span class="from">from</span>£25</td><td><span class="from">from</span>£28</td></tr>
+            <tr><td>Gel colour on toes</td><td><span class="from">from</span>£25</td><td><span class="from">from</span>£25</td></tr>
+          </table>
+        </div>
+
+        <div>
+          <h3>Other services</h3>
+          <p class="sub">&nbsp;</p>
+          <table>
+            <tr><th>Service</th><th>Price</th></tr>
+            <tr><td>Take off acrylic</td><td><span class="from">from</span>£12</td></tr>
+            <tr><td>Take off gel (hands)</td><td><span class="from">from</span>£10</td></tr>
+            <tr><td>Take off gel (toes)</td><td><span class="from">from</span>£12</td></tr>
+            <tr><td>Cut and shape</td><td><span class="from">from</span>£10</td></tr>
+            <tr><td>Manicure<small>no polish</small></td><td><span class="from">from</span>£15</td></tr>
+            <tr><td>Pedicure for men</td><td><span class="from">from</span>£35</td></tr>
+          </table>
+        </div>
+      </div>
+
+      <ul class="extras">
+        <li>Nail art and other services: price on request.</li>
+        <li>Special prices for students under 18 with a valid student card.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <span class="eyebrow">Find us</span>
+      <h2>Visit the salon</h2>
+      <div class="visit">
+        <div style="display:grid;gap:20px">
+          <div class="card hours" id="xmasHours" hidden>
+            <h3>Christmas opening hours</h3>
+          </div>
+          <div class="card hours" id="hours">
+            <h3>Opening hours</h3>
+            <div data-d="1"><span>Monday</span><span>9:30 – 18:30</span></div>
+            <div data-d="2"><span>Tuesday</span><span>9:30 – 18:30</span></div>
+            <div data-d="3"><span>Wednesday</span><span>9:30 – 18:30</span></div>
+            <div data-d="4"><span>Thursday</span><span>9:30 – 18:30</span></div>
+            <div data-d="5"><span>Friday</span><span>9:30 – 18:30</span></div>
+            <div data-d="6"><span>Saturday</span><span>9:00 – 18:00</span></div>
+            <div data-d="0"><span>Sunday</span><span>Closed</span></div>
+            <p style="margin-top:10px;font-size:.85rem;color:var(--muted)">Closed on bank holidays.</p>
+          </div>
+          <div class="card contact">
+            <h3>Contact</h3>
+            <p>2 East Walk, Harlow, CM20 1JH</p>
+            <p><a href="tel:+441279411299">01279 411 299</a></p>
+            <p><a href="mailto:info@vlondonnailsdesign.co.uk">info@vlondonnailsdesign.co.uk</a></p>
+          </div>
+        </div>
+        <div class="map">
+          <iframe title="Map to VLondon Nails Design" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=2+East+Walk,+Harlow+CM20+1JH&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="social">
+    <a href="https://www.instagram.com/vlondon_nails/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.facebook.com/VLondonNailsDesignHarlow" target="_blank" rel="noopener">Facebook</a>
+  </div>
+  © <span id="yr"></span> VLondon Nails Design, Harlow
+</footer>
+
+<div class="lb" id="lb"><button class="x" aria-label="Close">&times;</button><button class="pv" aria-label="Previous">&#8249;</button><img alt=""><button class="nx" aria-label="Next">&#8250;</button></div>
+
+<div class="bar">
+  <a href="tel:+441279411299">Call</a>
+  <a href="https://www.google.com/maps/search/?api=1&query=VLondon+Nails+Design+2+East+Walk+Harlow+CM20+1JH" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script>
+  // Opening hours in UK time. Bank holidays (England) listed below: update once a year.
+  var HOURS={1:[930,1830],2:[930,1830],3:[930,1830],4:[930,1830],5:[930,1830],6:[900,1800],0:null};
+  var BANK_HOLIDAYS=["2027-01-01","2027-03-26","2027-03-29","2027-05-03","2027-05-31","2027-08-30","2027-12-27","2027-12-28"];
+  var parts=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",year:"numeric",month:"2-digit",day:"2-digit",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date());
+  var p={};parts.forEach(function(x){p[x.type]=x.value});
+  var day={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[p.weekday];
+  var now=parseInt(p.hour,10)%24*100+parseInt(p.minute,10);
+  var iso=p.year+"-"+p.month+"-"+p.day;
+  // Christmas & New Year opening hours (overrides normal hours on these dates). null = closed
+  var SPECIAL=[
+    ["2026-12-16","Wednesday 16 December",[900,1900]],["2026-12-17","Thursday 17 December",[900,1900]],
+    ["2026-12-18","Friday 18 December",[900,1900]],["2026-12-19","Saturday 19 December",[900,1900]],
+    ["2026-12-20","Sunday 20 December",[900,1700]],["2026-12-21","Monday 21 December",[900,1900]],
+    ["2026-12-22","Tuesday 22 December",[900,1900]],["2026-12-23","Wednesday 23 December",[900,1900]],
+    ["2026-12-24","Thursday 24 December (Christmas Eve)",[900,1700]],["2026-12-25","Friday 25 December (Christmas Day)",null],
+    ["2026-12-26","Saturday 26 December (Boxing Day)",null],["2026-12-27","Sunday 27 December",null],
+    ["2026-12-28","Monday 28 December",[930,1830]],["2026-12-29","Tuesday 29 December",[930,1830]],
+    ["2026-12-30","Wednesday 30 December",[930,1830]],["2026-12-31","Thursday 31 December (New Year's Eve)",[930,1700]],
+    ["2027-01-01","Friday 1 January (New Year's Day)",null],["2027-01-02","Saturday 2 January",[930,1830]]
+  ];
+  var sp=null;SPECIAL.forEach(function(r){if(r[0]===iso)sp=r});
+  var h=sp?sp[2]:(BANK_HOLIDAYS.indexOf(iso)>-1?null:HOURS[day]);
+  var open=h&&now>=h[0]&&now<h[1];
+  var fmt=function(t){return Math.floor(t/100)+":"+String(t%100).padStart(2,"0")};
+  document.getElementById("openNow").innerHTML='<span class="dot'+(open?' on':'')+'"></span>'+
+    (open?"Open now until "+fmt(h[1]):"Closed now");
+  if(!sp){var row=document.querySelector('#hours [data-d="'+day+'"]'); if(row) row.classList.add("today");}
+  // Show the Christmas hours card while the Christmas theme is on and the dates are still to come
+  var xh=document.getElementById("xmasHours");
+  if(document.documentElement.classList.contains("xmas") && iso<=SPECIAL[SPECIAL.length-1][0]){
+    SPECIAL.forEach(function(r){
+      var d=document.createElement("div");if(r[0]===iso)d.className="today";
+      d.innerHTML="<span>"+r[1].replace(/ \((.+)\)/,"<small>$1</small>")+"</span><span>"+(r[2]?fmt(r[2][0])+" – "+fmt(r[2][1]):"Closed")+"</span>";
+      xh.appendChild(d);
+    });
+    xh.hidden=false;
+  } else { var xl=document.getElementById("xhLink"); if(xl) xl.style.display="none"; }
+  document.getElementById("yr").textContent=p.year;
+
+  // Gallery: show more + lightbox
+  var grid=document.getElementById("grid"),more=document.getElementById("showMore");
+  more.onclick=function(){grid.classList.add("all");more.style.display="none"};
+  var items=[].slice.call(grid.querySelectorAll(".g")),lb=document.getElementById("lb"),lbImg=lb.querySelector("img"),cur=0;
+  function show(i){cur=(i+items.length)%items.length;var im=items[cur].querySelector("img");lbImg.src=im.src;lbImg.alt=im.alt;lb.classList.add("on")}
+  items.forEach(function(b,i){b.onclick=function(){show(i)}});
+  lb.querySelector(".x").onclick=function(){lb.classList.remove("on")};
+  lb.querySelector(".pv").onclick=function(e){e.stopPropagation();show(cur-1)};
+  lb.querySelector(".nx").onclick=function(e){e.stopPropagation();show(cur+1)};
+  lb.onclick=function(e){if(e.target===lb)lb.classList.remove("on")};
+  document.addEventListener("keydown",function(e){if(!lb.classList.contains("on"))return;if(e.key==="Escape")lb.classList.remove("on");if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1)});
+  var sx=0;lb.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener("touchend",function(e){var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1))});
+  // Gentle snowfall (Christmas theme only)
+  (function(){
+    if(!document.documentElement.classList.contains("xmas"))return;
+    if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+    var c=document.getElementById("snow"),x=c.getContext("2d"),W,H,f=[];
+    function size(){W=c.width=innerWidth;H=c.height=innerHeight}
+    size();addEventListener("resize",size);
+    var n=Math.min(70,Math.round(innerWidth/14));
+    for(var i=0;i<n;i++)f.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.2+.8,s:Math.random()*.6+.3,d:Math.random()*Math.PI*2});
+    (function tick(){
+      x.clearRect(0,0,W,H);x.fillStyle="rgba(255,255,255,.9)";x.shadowColor="rgba(160,140,130,.5)";x.shadowBlur=3;
+      f.forEach(function(p){p.y+=p.s;p.d+=.01;p.x+=Math.sin(p.d)*.4;if(p.y>H){p.y=-5;p.x=Math.random()*W}
+        x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill()});
+      requestAnimationFrame(tick);
+    })();
+  })();
+</script>
+</body>
+</html>
