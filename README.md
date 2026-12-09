@@ -18,3 +18,9 @@ Chạy miễn phí trên GitHub Pages, không cần máy chủ hay cơ sở dữ
 - **Bank holidays:** danh sách `BANK_HOLIDAYS`, cập nhật mỗi năm.
 - **Giờ mở cửa thường:** biến `HOURS` và khung "Opening hours" trong HTML.
 - **Bảng giá:** phần `<section id="prices">`.
+
+## SEO
+- `index.html` có title, meta description, canonical, Open Graph (ảnh chia sẻ `images/share.jpg`) và dữ liệu cấu trúc `NailSalon` (JSON-LD: địa chỉ, giờ mở cửa, điện thoại, mạng xã hội). **Đổi giờ hay giá thì sửa cả phần JSON-LD.**
+- `robots.txt`, `sitemap.xml` (sửa `lastmod` khi cập nhật nội dung lớn).
+- `404.html` chuyển các đường dẫn cũ của Wix về trang chủ.
+- Favicon: `favicon.ico`, `favicon.png`, `apple-touch-icon.png`.
